@@ -32,8 +32,8 @@ COMMUNITY   = 2 followers</code></pre>
 
 ## Infrastructure shipped
 
-- **[e-commerce](https://github.com/Royson-629/e-commerce)** — A full-stack E-Commerce Admin Dashboard built with Java, Spring Boot, React, and PostgreSQL, featuring product and category management, inventory updates, REST API integration, and Cloudinary image uploads. · ⭐ 0
-- **[JobPortals](https://github.com/Royson-629/JobPortals)** — Demo Project using SpringBoots · ⭐ 0
+- **[e-commerce](https://github.com/Royson-629/e-commerce)** — A full-stack E-Commerce Admin Dashboard built with Java, Spring Boot, React, and PostgreSQL, featuring product and category management, inventory updates, REST API integration, and Cloudinary image uploads. · ⭐ 1
+- **[JobPortals](https://github.com/Royson-629/JobPortals)** — Demo Project using SpringBoots · ⭐ 1
 
 ## Platform toolkit
 
